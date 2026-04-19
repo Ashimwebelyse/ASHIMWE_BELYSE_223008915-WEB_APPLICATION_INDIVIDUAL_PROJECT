@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>student registration form</title>
+</head>
+<body style="margin: 20px;font-family: arial;">
+	<h2 style="text-align: center;">STUDENT REGISTRATION FORM</h2>
+	<form action=""method="post">
+		<table>
+			<tr>
+				<td><b>FIRST NAME</b></td>
+				<td><input type="text" name="firstname"></td>
+			</tr>
+			<tr>
+				<td><b>DATE OF BIRTH</b></td>
+				<td>
+					<select name="day">
+						<option>day</option>
+						<option>1</option><option>2</option><option>3</option>
+						<option>4</option><option>5</option><option>6</option>
+						<option>7</option><option>8</option><option>9</option>
+						<option>10</option><option>11</option><option>12</option>
+						<option>13</option><option>14</option><option>15</option>
+						<option>16</option><option>17</option><option>18</option>
+						<option>19</option><option>20</option><option>21</option>
+						<option>22</option><option>23</option><option>24</option>
+						<option>25</option><option>26</option><option>27</option>
+						<option>28</option><option>29</option><option>30</option>
+						<option>31</option>
+					</select>
+					<select name="month">
+						<option>month</option>
+						<option>january</option><option>february</option>
+						<option>march</option><option>april</option>
+						<option>may</option><option>june</option>
+						<option>july</option><option>august</option>
+						<option>september</option><option>october</option>
+						<option>november</option><option>december</option>
+					</select>
+					<select name="year">
+						<option>year</option>
+						<option>2010</option><option>2009</option>
+						<option>2008</option><option>2007</option>
+						<option>2006</option><option>2005</option>
+						<option>2004</option><option>2003</option>
+						<option>2002</option><option>2001</option>
+						<option>2000</option><option>1999</option>
+						<option>1998</option><option>1997</option>
+						<option>1996</option><option>1995</option>
+						<option>1990</option><option>1985</option>
+						<option>1980</option>
+						
+					</select>
+			</tr>
+			
+			<!-- Email -->
+            <tr>
+                <td><b>EMAIL ID</b></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <!-- Mobile -->
+            <tr>
+                <td><b>MOBILE NUMBER</b></td>
+                <td><input type="text" name="mobile"></td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+                <td><b>GENDER</b></td>
+                <td>
+                    Male <input type="radio" name="gender" value="male">
+                    Female <input type="radio" name="gender" value="female">
+                </td>
+            </tr>
+
+            <!-- Address -->
+            <tr>
+                <td><b>ADDRESS</b></td>
+                <td><textarea name="address" rows="4" cols="30"></textarea></td>
+            </tr>
+
+            <!-- City -->
+            <tr>
+                <td><b>CITY</b></td>
+                <td><input type="text" name="city"></td>
+            </tr>
+
+            <!-- Pin Code -->
+            <tr>
+                <td><b>PIN CODE</b></td>
+                <td><input type="text" name="pincode"></td>
+            </tr>
+
+            <!-- State -->
+            <tr>
+                <td><b>STATE</b></td>
+                <td><input type="text" name="state"></td>
+            </tr>
+
+            <!-- Country -->
+            <tr>
+                <td><b>COUNTRY</b></td>
+                <td>
+                    <select name="country">
+                        <option>Select Country</option>
+                        <option>Rwanda</option>
+                        <option>Uganda</option>
+                        <option>Kenya</option>
+                        <option>Tanzania</option>
+                        <option>Burundi</option>
+                        <option>Congo</option>
+                        <option>India</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                        <option>Canada</option>
+                        <option>Australia</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Hobbies -->
+            <tr>
+                <td><b>HOBBIES</b></td>
+                <td>
+                    Drawing <input type="checkbox" name="hobbies" value="Drawing">
+                    Singing <input type="checkbox" name="hobbies" value="Singing">
+                    Dancing <input type="checkbox" name="hobbies" value="Dancing">
+                    Sketching <input type="checkbox" name="hobbies" value="Sketching">
+                    Others <input type="checkbox" name="hobbies" value="Others">
+                </td>
+            </tr>
+
+            <!-- Space -->
+<tr>
+    <td colspan="2" style="height:15px;"></td>
+</tr>
+
+<!-- Qualification -->
+<tr>
+    <td><b>QUALIFICATION</b></td>
+    <td>
+        <table>
+            <tr>
+                <td>Sl.No</td>
+                <td>Examination</td>
+                <td>Board</td>
+                <td>Percentage</td>
+                <td>Year of Passing</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" size="10" maxlength="10"></td>
+                <td><input type="text" size="8"></td>
+                <td><input type="text" size="8"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" size="10" maxlength="10"></td>
+                <td><input type="text" size="8"></td>
+                <td><input type="text" size="8"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" size="10" maxlength="10"></td>
+                <td><input type="text" size="8"></td>
+                <td><input type="text" size="8"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" size="10" maxlength="10"></td>
+                <td><input type="text" size="8"></td>
+                <td><input type="text" size="8"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td style="text-align:center;">(10 char max)</td>
+                <td style="text-align:center;">(upto 2 decimal)</td>
+                <td></td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<!-- Courses -->
+<tr>
+    <td><b>COURSES<br>APPLIED FOR</b></td>
+    <td>
+        BCA <input type="radio" name="course" value="BCA">
+        B.Com <input type="radio" name="course" value="BCom">
+        B.Sc <input type="radio" name="course" value="BSc">
+        B.A <input type="radio" name="course" value="BA">
+    </td>
+</tr>
+
+<!-- Buttons -->
+<tr>
+    <td></td>
+    <td style="text-align:center;">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+</table>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery - Grand Hotel</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { font-family: Arial, sans-serif; }
+
+        
+        .navbar {
+            background-color: #8B0000;
+            overflow: hidden;
+        }
+
+        .navbar a {
+            float: left;
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            font-size: 16px;
+        }
+
+        .navbar a:hover { background-color: #600000; }
+        .navbar a.active { background-color: #600000; }
+
+        
+        .page-header {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .page-header h1 { font-size: 40px; color: gold; }
+        .page-header p { color: #ccc; margin-top: 10px; font-size: 16px; }
+
+
+        .gallery-section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .gallery-section h2 {
+            color: #8B0000;
+            font-size: 26px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* GALLERY GRID */
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery-item {
+            width: 280px;
+            border: 3px solid #8B0000;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .gallery-item a {
+            display: block;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item img:hover {
+            opacity: 0.8;
+        }
+
+        .gallery-item p {
+            background-color: #8B0000;
+            color: white;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        
+        .footer {
+            background-color: #1a1a1a;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="order.php">Order</a>
+        <a href="contact.php">Contact Us</a>
+        <a href="login.php">Login</a>
+    </div>
+
+    
+    <div class="page-header">
+        <h1>Our Gallery</h1>
+        <p>Click any picture to order that item</p>
+    </div>
+
+
+    <div class="gallery-section">
+        <h2>Foods & Drinks</h2>
+
+        <div class="gallery-grid">
+
+            
+            <div class="gallery-item">
+                <a href="order.php">
+                    <img src="juice.png" alt="Fresh Juice">
+                </a>
+                <p>Fresh Juice - Click to Order</p>
+            </div>
+
+            
+            <div class="gallery-item">
+                <a href="order.php">
+                    <img src="fish.png" alt="Grilled Fish">
+                </a>
+                <p>Grilled Fish - Click to Order</p>
+            </div>
+
+            
+            <div class="gallery-item">
+                <a href="order.php">
+                    <img src="drinks.png" alt="Soft Drinks">
+                </a>
+                <p>Soft Drinks - Click to Order</p>
+            </div>
+
+            
+            <div class="gallery-item">
+                <a href="order.php">
+                    <img src="colddrinks.png" alt="Cold Drinks">
+                </a>
+                <p>Cold Drinks - Click to Order</p>
+            </div>
+
+            
+            <div class="gallery-item">
+                <a href="order.php">
+                    <img src="chicken.png" alt="Grilled Chicken">
+                </a>
+                <p>Grilled Chicken - Click to Order</p>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div class="footer">
+        <p>&copy; 2026 Grand Hotel. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
